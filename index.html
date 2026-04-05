@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bordrom — Gizlilik Politikası</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0f0f13; color: #e2e2e8; line-height: 1.7; }
+    .header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); padding: 48px 24px 36px; text-align: center; border-bottom: 1px solid #2a2a3e; }
+    .header h1 { font-size: 2rem; font-weight: 800; color: #00D4AA; letter-spacing: -0.5px; }
+    .header p  { color: #9999bb; margin-top: 8px; font-size: 0.9rem; }
+    .badge { display: inline-block; background: #00D4AA22; color: #00D4AA; border: 1px solid #00D4AA44; border-radius: 20px; padding: 4px 14px; font-size: 0.8rem; margin-top: 12px; }
+    .container { max-width: 760px; margin: 0 auto; padding: 32px 24px 64px; }
+    .section { background: #1a1a26; border: 1px solid #2a2a3e; border-radius: 16px; padding: 24px; margin-bottom: 16px; }
+    .section h2 { font-size: 1rem; font-weight: 700; color: #00D4AA; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+    .section h2::before { content: ''; display: inline-block; width: 4px; height: 18px; background: #00D4AA; border-radius: 2px; }
+    .section p  { color: #b0b0cc; font-size: 0.92rem; }
+    .section ul { color: #b0b0cc; font-size: 0.92rem; padding-left: 20px; }
+    .section ul li { margin-bottom: 6px; }
+    .footer { text-align: center; color: #555577; font-size: 0.8rem; padding: 24px; border-top: 1px solid #2a2a3e; }
+    a { color: #00D4AA; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<div class="header">
+  <h1>🔒 Gizlilik Politikası</h1>
+  <p>Bordrom — Depexia tarafından geliştirilmiştir</p>
+  <span class="badge">Son güncelleme: Nisan 2025</span>
+</div>
+
+<div class="container">
+
+  <div class="section">
+    <h2>1. Giriş</h2>
+    <p>Depexia tarafından geliştirilen <strong>Bordrom</strong> uygulamasını kullandığınız için teşekkür ederiz. Bu Gizlilik Politikası, Uygulamayı kullanırken kişisel verilerinizin nasıl toplandığını, kullanıldığını ve korunduğunu açıklamaktadır.</p>
+    <br>
+    <p>Uygulamayı kullanmaya devam ederek bu politikayı kabul etmiş sayılırsınız.</p>
+  </div>
+
+  <div class="section">
+    <h2>2. Toplanan Veriler</h2>
+    <p>Uygulama aşağıdaki verileri toplar ve işler:</p>
+    <ul>
+      <li><strong>Hesap Bilgileri:</strong> E-posta adresi, görünen isim (Google veya e-posta ile giriş yapıldığında Firebase Authentication aracılığıyla).</li>
+      <li><strong>Maaş ve Bordro Verileri:</strong> Brüt/net maaş, saatlik ücret, SGK parametreleri, vergi matrahı ve kesintiler. Bu veriler yalnızca sizin tarafınızdan girilen bilgilerdir.</li>
+      <li><strong>Puantaj Verileri:</strong> Çalışma saatleri, izin kayıtları, fazla mesai ve vardiya bilgileri.</li>
+      <li><strong>Teknik Veriler:</strong> Uygulama çöküş raporları ve performans istatistikleri (Firebase Crashlytics / Analytics aracılığıyla, anonim olarak).</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>3. Verilerin Kullanım Amacı</h2>
+    <p>Toplanan veriler yalnızca aşağıdaki amaçlar için kullanılır:</p>
+    <ul>
+      <li>Bordro hesaplamalarının yapılması ve gösterilmesi</li>
+      <li>Puantaj kayıtlarının saklanması ve raporlanması</li>
+      <li>Hesabınızın güvenliğinin sağlanması</li>
+      <li>Uygulama performansının iyileştirilmesi (anonim istatistikler)</li>
+    </ul>
+    <br>
+    <p>Verileriniz hiçbir koşulda üçüncü taraflara <strong>satılmaz, kiralanmaz veya pazarlama amacıyla paylaşılmaz.</strong></p>
+  </div>
+
+  <div class="section">
+    <h2>4. Veri Güvenliği</h2>
+    <ul>
+      <li><strong>Yerel Veritabanı Şifrelemesi:</strong> Cihazınızdaki tüm veriler SQLCipher ile AES-256 standardında şifrelenir.</li>
+      <li><strong>Aktarım Güvenliği:</strong> Firebase ile yapılan tüm iletişimler TLS/SSL protokolü üzerinden gerçekleştirilir.</li>
+      <li><strong>Kimlik Doğrulama:</strong> Firebase Authentication ile güvenli oturum yönetimi sağlanır.</li>
+      <li><strong>Biyometrik Kilit:</strong> İsteğe bağlı olarak parmak izi veya yüz tanıma ile uygulama kilitlenebilir.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>5. Veri Saklama ve Silme</h2>
+    <ul>
+      <li><strong>Yerel veri:</strong> Uygulamayı cihazınızdan kaldırdığınızda tüm yerel veriler silinir.</li>
+      <li><strong>Bulut yedekleri:</strong> Google Drive yedeklemesi yalnızca sizin açık onayınızla gerçekleşir. Bu yedekleri istediğiniz zaman Drive üzerinden silebilirsiniz.</li>
+      <li><strong>Hesap silme:</strong> Uygulamadaki "Hesabı Sil" seçeneğiyle Firebase'deki tüm verileriniz kalıcı olarak silinir.</li>
+    </ul>
+    <br>
+    <p>Türkiye'de yerleşik kullanıcılar için <strong>KVKK</strong> kapsamındaki haklarınız saklıdır.</p>
+  </div>
+
+  <div class="section">
+    <h2>6. Üçüncü Taraf Hizmetleri</h2>
+    <ul>
+      <li><strong>Google Firebase:</strong> Kimlik doğrulama, bulut veritabanı, analitik ve crash raporlama. (<a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>)</li>
+      <li><strong>Google Play Billing:</strong> Abonelik işlemleri. Google'ın ödeme gizlilik politikası geçerlidir.</li>
+      <li><strong>Google Drive API:</strong> İsteğe bağlı yedekleme. Yalnızca onay verildiğinde aktif olur.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>7. KVKK Kapsamındaki Haklarınız</h2>
+    <p>6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında aşağıdaki haklara sahipsiniz:</p>
+    <ul>
+      <li>Kişisel verilerinizin işlenip işlenmediğini öğrenme</li>
+      <li>İşlenmişse buna ilişkin bilgi talep etme</li>
+      <li>Verilerin silinmesini veya yok edilmesini isteme</li>
+      <li>Yurt içi veya yurt dışına aktarılıp aktarılmadığını öğrenme</li>
+    </ul>
+    <br>
+    <p>Bu haklarınızı kullanmak için <a href="mailto:depexia@gmail.com">depexia@gmail.com</a> adresine yazabilirsiniz.</p>
+  </div>
+
+  <div class="section">
+    <h2>8. İletişim</h2>
+    <p>Gizlilik politikasıyla ilgili sorularınız için:</p>
+    <br>
+    <p><strong>Depexia</strong><br>
+    E-posta: <a href="mailto:depexia@gmail.com">depexia@gmail.com</a></p>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>Bordrom &copy; 2025 Depexia — Tüm hakları saklıdır.</p>
+  <p style="margin-top: 6px;"><a href="mailto:depexia@gmail.com">depexia@gmail.com</a></p>
+</div>
+
+</body>
+</html>
